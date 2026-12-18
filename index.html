@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gym Planner</title>
+
+  <!-- These lines let the app run full screen with its own icon when added to the iPhone home screen -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Gym Planner">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app"></main>
+
+  <nav class="tabbar">
+    <button data-tab="train" class="tab">🏋️<span>Train</span></button>
+    <button data-tab="programme" class="tab">📋<span>Programme</span></button>
+    <button data-tab="history" class="tab">📈<span>History</span></button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
